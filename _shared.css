@@ -1,0 +1,67 @@
+/* Shared styles for the Flossy legal/support site */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: 'Cairo', 'Segoe UI', Tahoma, Arial, sans-serif;
+    background: #F7F8F5;
+    color: #14221F;
+    line-height: 1.8;
+}
+.header {
+    background: linear-gradient(135deg, #36C6DC, #1FA6BD);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+.header h1 { font-size: 2em; margin-bottom: 10px; }
+.header p { font-size: 1.1em; opacity: 0.95; }
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 18px rgba(26,43,39,0.06);
+}
+.card.linkcard {
+    text-decoration: none;
+    color: #14221F;
+    display: block;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+.card.linkcard:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(26,43,39,0.10);
+}
+.card h2 {
+    color: #1FA6BD;
+    margin-bottom: 16px;
+    font-size: 1.4em;
+}
+.card h3 {
+    color: #14221F;
+    margin: 20px 0 10px;
+    font-size: 1.1em;
+}
+.card p, .card li { margin-bottom: 10px; }
+.card ul, .card ol { padding-right: 24px; margin-bottom: 16px; }
+.muted { color: #5B6B67; font-size: 0.95em; }
+a { color: #1FA6BD; }
+a:hover { text-decoration: underline; }
+.contact {
+    background: #E8F9FC;
+    border-right: 4px solid #36C6DC;
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-top: 16px;
+}
+.contact strong { color: #1FA6BD; }
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    color: #98A4A1;
+    font-size: 0.9em;
+}

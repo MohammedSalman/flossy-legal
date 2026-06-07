@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حذف الحساب والبيانات - فلوسي</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="_shared.css">
+</head>
+<body>
+    <div class="header">
+        <h1>حذف الحساب والبيانات</h1>
+        <p>فلوسي · Flossy</p>
+    </div>
+    <div class="container">
+        <div class="card">
+            <h2>كيف تحذف حسابك</h2>
+            <p>تكدر تحذف حسابك وكل بياناتك نهائياً بطريقتين:</p>
+
+            <h3>1. من داخل التطبيق (الأسهل)</h3>
+            <ol>
+                <li>افتح فلوسي.</li>
+                <li>روح إلى تبويب <strong>الإعدادات</strong>.</li>
+                <li>اضغط على <strong>"حذف الحساب"</strong>.</li>
+                <li>أكّد الحذف.</li>
+            </ol>
+            <p>كل بياناتك (زبائن، ديون، دفعات، مصاريف، تذكيرات، كشوف) راح تنحذف فوراً ولا يمكن استرجاعها.</p>
+
+            <h3>2. عبر البريد الإلكتروني</h3>
+            <p>إذا ما تكدر توصل لخيار الحذف داخل التطبيق، ارسل لنا إيميل من نفس البريد المرتبط بحسابك، أو اكتب رقم هاتفك المسجل بالتطبيق:</p>
+            <div class="contact">
+                <p><strong>البريد:</strong> <a href="mailto:mohammadw2000@gmail.com?subject=طلب حذف حساب فلوسي">mohammadw2000@gmail.com</a></p>
+                <p><strong>عنوان الرسالة:</strong> طلب حذف حساب فلوسي</p>
+                <p class="muted">سنحذف حسابك خلال 7 أيام عمل ونؤكد بالرد.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>شنو يصير لبياناتك بعد الحذف</h2>
+            <ul>
+                <li><strong>زبائنك وديونهم:</strong> تنحذف فوراً من Firestore.</li>
+                <li><strong>صور الزبائن:</strong> تنحذف من Firebase Storage.</li>
+                <li><strong>الدفعات والمصاريف والتذكيرات:</strong> تنحذف كلها.</li>
+                <li><strong>جلسة واتساب المربوطة:</strong> تنفصل وتنحذف من خوادمنا.</li>
+                <li><strong>سجلات الفوترة:</strong> نحتفظ بسجل بسيط للاشتراكات لمدة لا تتجاوز 7 سنوات (متطلب محاسبي قانوني)، لكن دون أي بيانات لزبائنك.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>قبل ما تحذف</h2>
+            <p>إذا تحب تحتفظ بنسخة من بياناتك قبل الحذف:</p>
+            <ul>
+                <li>طلّع كشف PDF لكل زبون من صفحة الزبون.</li>
+                <li>طلّع التقرير العام من صفحة التقارير.</li>
+            </ul>
+            <p>بعد الحذف ما تكدر تسترجع البيانات نهائياً.</p>
+        </div>
+    </div>
+    <footer>
+        <p><a href="index.html">الرئيسية</a> · <a href="support.html">الدعم</a> · <a href="privacy-policy.html">الخصوصية</a></p>
+        <p>© 2026 Flossy · فلوسي</p>
+    </footer>
+</body>
+</html>
